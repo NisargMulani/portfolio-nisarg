@@ -155,7 +155,7 @@ export function AboutSection() {
             <div className="relative z-10 text-center">
               <p className="text-xl leading-relaxed max-w-4xl mx-auto">
                 <span className="bg-gradient-to-r from-blue-400 via-white to-blue-400 bg-clip-text text-transparent">
-                  I&apos;m Pratham Gabani, a B.Tech Computer Science student passionate about GenAI development, machine learning, and deep learning. I have a strong foundation in DSA, competitive programming, and scalable AI/ML system design. Currently exploring DevOps to bridge deployment and automation.
+                  I&apos;m Nisarg Mulani, a B.Tech Computer Science student passionate about GenAI development, machine learning, and deep learning. I have a strong foundation in DSA, competitive programming, and scalable AI/ML system design. Currently exploring DevOps to bridge deployment and automation.
                 </span>
               </p>
             </div>

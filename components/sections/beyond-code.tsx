@@ -1,8 +1,7 @@
 "use client"
 
 import { motion } from "framer-motion"
-import { useState } from "react"
-import { Mountain, Target, Dumbbell, Zap } from "lucide-react"
+import { Mountain, Target, Dumbbell } from "lucide-react"
 
 const interests = [
   {

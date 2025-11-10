@@ -10,6 +10,7 @@ const navigation = [
   { name: "Projects", href: "#projects" },
   { name: "Competitive", href: "#competitive-programming" },
   { name: "Contact", href: "#contact" },
+  { name: "Cover Letter", href: "/cover-letter", isPage: true },
 ]
 
 export function Navbar() {
@@ -48,10 +49,14 @@ export function Navbar() {
     }
   }, [])
 
-  const scrollToSection = (href: string) => {
-    const element = document.getElementById(href.slice(1))
-    if (element) {
-      element.scrollIntoView({ behavior: "smooth" })
+  const handleNavigation = (item: { href: string, isPage?: boolean }) => {
+    if (item.isPage) {
+      window.location.href = item.href
+    } else {
+      const element = document.getElementById(item.href.slice(1))
+      if (element) {
+        element.scrollIntoView({ behavior: "smooth" })
+      }
     }
   }
 
@@ -72,7 +77,7 @@ export function Navbar() {
           {navigation.map((item, index) => (
             <motion.button
               key={item.name}
-              onClick={() => scrollToSection(item.href)}
+              onClick={() => handleNavigation(item)}
               className={cn(
                 "relative px-6 py-3 text-sm font-medium rounded-full transition-all duration-300",
                 activeSection === item.href.slice(1)

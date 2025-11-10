@@ -92,6 +92,27 @@ interface LeetCodeData {
 }
 
 // LeetCode API (using unofficial GraphQL endpoint)
+async function fetchWithRetry(url: string, options: RequestInit, retries = 3, delay = 1000): Promise<Response> {
+  for (let i = 0; i < retries; i++) {
+    try {
+      const response = await fetch(url, options);
+      if (response.ok) return response;
+      
+      // If rate limited, wait longer
+      if (response.status === 429) {
+        await new Promise(resolve => setTimeout(resolve, delay * 2));
+        continue;
+      }
+      
+      throw new Error(`HTTP error! status: ${response.status}`);
+    } catch (error) {
+      if (i === retries - 1) throw error;
+      await new Promise(resolve => setTimeout(resolve, delay));
+    }
+  }
+  throw new Error('Max retries reached');
+}
+
 export async function fetchLeetCodeData(username: string): Promise<LeetCodeData | null> {
   try {
     const query = `
@@ -114,12 +135,17 @@ export async function fetchLeetCodeData(username: string): Promise<LeetCodeData 
       }
     `;
 
-    const response = await fetch('https://leetcode.com/graphql', {
+    const response = await fetchWithRetry('https://leetcode.com/graphql', {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
         'Referer': 'https://leetcode.com',
+        'Origin': 'https://leetcode.com',
+        'Accept': 'application/json',
+        'Accept-Language': 'en-US,en;q=0.9',
+        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36',
       },
+      credentials: 'omit',
       body: JSON.stringify({
         query,
         variables: { username },

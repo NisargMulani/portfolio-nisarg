@@ -15,7 +15,7 @@ export function Footer() {
             className="text-center"
           >
             <h3 className="text-lg font-bold bg-gradient-to-r from-blue-400 via-white to-blue-400 bg-clip-text text-transparent mb-1">
-              Pratham Gabani
+              Nisarg Mulani
             </h3>
             <p className="text-sm text-gray-400">Software Engineer • GenAI Developer</p>
           </motion.div>
@@ -28,7 +28,7 @@ export function Footer() {
             className="text-center space-y-1"
           >
             <p className="text-xs text-gray-500">
-              © {new Date().getFullYear()} Pratham Gabani. All rights reserved.
+              © {new Date().getFullYear()} Nisarg Mulani. All rights reserved.
             </p>
             <p className="text-xs text-gray-600">
               Built with <span className="text-blue-400">Next.js</span> & <span className="text-blue-400">Framer Motion</span>

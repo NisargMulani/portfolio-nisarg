@@ -1,7 +1,12 @@
 import { HeroSection } from "../../components/sections/hero";
 import { AboutSection } from "../../components/sections/about";
+import { ValuesPhilosophySection } from "../../components/sections/values-philosophy";
+import { WorkExperienceSection } from "../../components/sections/work-experience";
 import { ProjectsSection } from "../../components/sections/projects";
 import { CompetitiveProgrammingSection } from "../../components/sections/competitive-programming";
+import { GlobalEthicsSection } from "../../components/sections/global-ethics";
+import { CareerDevelopmentSection } from "../../components/sections/career-development";
+import { CoverLetterSection } from "../../components/sections/cover-letter";
 import { ContactSection } from "../../components/sections/contact";
 
 export default function HomePage() {
@@ -23,8 +28,12 @@ export default function HomePage() {
       <div className="relative z-10">
         <HeroSection />
         <AboutSection />
+        <ValuesPhilosophySection />
+        <WorkExperienceSection />
         <ProjectsSection />
         <CompetitiveProgrammingSection />
+        <GlobalEthicsSection />
+        <CareerDevelopmentSection />
         <ContactSection />
       </div>
     </div>

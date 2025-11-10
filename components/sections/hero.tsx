@@ -27,14 +27,14 @@ export function HeroSection() {
           <motion.h1
             initial={{ opacity: 0, y: 50 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.3, ease: "easeOut" }}
+            transition={{ duration: 0.4, delay: 0.15, ease: "easeOut" }}
             className="text-5xl sm:text-6xl lg:text-8xl font-bold mb-6"
           >
             <span className="text-white">
-              Pratham 
+              Nisarg 
             </span>{" "}
             <span className="bg-gradient-to-r from-white to-blue-400 bg-clip-text text-transparent">
-              Gabani
+              Mulani
             </span>
           </motion.h1>
 
@@ -42,7 +42,7 @@ export function HeroSection() {
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.6 }}
+            transition={{ duration: 0.4, delay: 0.3 }}
             className="mb-8"
           >
             <div className="inline-flex items-center gap-2 px-6 py-3 bg-gray-900/50 border border-gray-700/50 rounded-full text-lg sm:text-xl font-semibold backdrop-blur-sm">
@@ -57,7 +57,7 @@ export function HeroSection() {
           <motion.p
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.9 }}
+            transition={{ duration: 0.4, delay: 0.45 }}
             className="text-lg sm:text-xl lg:text-2xl mb-12 max-w-4xl mx-auto leading-relaxed"
           >
             <span className="bg-gradient-to-r from-blue-400 via-white to-blue-400 bg-clip-text text-transparent">
@@ -93,12 +93,12 @@ export function HeroSection() {
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 1.2 }}
+            transition={{ duration: 0.4, delay: 0.6 }}
             className="flex justify-center mb-16"
           >
             <motion.a
               href="/resume.pdf"
-              download="pratham gabani.pdf"
+              download="Nisarg Mulani.pdf"
               className="modern-button group relative px-10 py-5 rounded-xl font-bold text-xl shadow-2xl overflow-hidden"
               whileHover={{ scale: 1.08, y: -3 }}
               whileTap={{ scale: 0.95 }}
@@ -115,7 +115,7 @@ export function HeroSection() {
           <motion.div
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
-            transition={{ duration: 0.8, delay: 1.5 }}
+            transition={{ duration: 0.4, delay: 0.75 }}
             className="flex flex-col items-center"
           >
             <p className="text-gray-400 mb-4 text-sm">Scroll to discover more</p>

@@ -8,20 +8,20 @@ const contactInfo = [
   {
     icon: Mail,
     label: "Email",
-    value: "prathamgabani@gmail.com",
-    href: "mailto:prathamgabani@gmail.com"
+    value: "mulaninisarg05@gmail.com",
+    href: "mailto:mulaninisarg05@gmail.com"
   },
   {
     icon: Github,
     label: "GitHub",
-    value: "github.com/pratham200",
-    href: "https://github.com/pratham200"
+    value: "github.com/NisargMulani",
+    href: "https://github.com/NisargMulani"
   },
   {
     icon: Linkedin,
     label: "LinkedIn",
-    value: "linkedin.com/in/pratham-gabani",
-    href: "https://linkedin.com/in/pratham-gabani"
+    value: "linkedin.com/in/nisarg-mulani",
+    href: "https://linkedin.com/in/nisarg-mulani"
   }
 ]
 
@@ -74,7 +74,7 @@ export function ContactSection() {
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6 }}
+          transition={{ duration: 0.3 }}
           className="text-center mb-16"
         >
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-4">
@@ -91,7 +91,7 @@ export function ContactSection() {
           <motion.div
             initial={{ opacity: 0, x: -30 }}
             whileInView={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.6 }}
+            transition={{ duration: 0.3 }}
             className="space-y-8"
           >
             <div>
@@ -113,7 +113,7 @@ export function ContactSection() {
                   className="flex items-center gap-4 p-4 bg-gray-800/30 border border-gray-700 rounded-xl hover:border-primary/50 hover:bg-gray-800/50 transition-colors group"
                   initial={{ opacity: 0, x: -20 }}
                   whileInView={{ opacity: 1, x: 0 }}
-                  transition={{ delay: index * 0.1, duration: 0.4 }}
+                  transition={{ delay: index * 0.05, duration: 0.2 }}
                   whileHover={{ scale: 1.02 }}
                 >
                   <div className="p-3 bg-primary/20 text-primary rounded-lg group-hover:bg-primary group-hover:text-white transition-all">
@@ -131,7 +131,7 @@ export function ContactSection() {
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.3, duration: 0.5 }}
+              transition={{ delay: 0.15, duration: 0.2 }}
               className="bg-gray-800/30 border border-gray-700 rounded-xl p-6"
             >
               <div className="flex items-center gap-3 mb-3">
@@ -151,7 +151,7 @@ export function ContactSection() {
           <motion.div
             initial={{ opacity: 0, x: 30 }}
             whileInView={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.6 }}
+            transition={{ duration: 0.3 }}
             className="bg-gray-800/30 border border-gray-700 rounded-xl p-8"
           >
             <h3 className="text-2xl font-bold mb-6 text-white">Send a Message</h3>
